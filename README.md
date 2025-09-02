@@ -84,7 +84,7 @@ No outputs.
 
 | Name | Version |
 |------|---------|
-| <a name="requirement_google"></a> [google](#requirement\_google) | ~> 5.7.0 |
+| <a name="requirement_google"></a> [google](#requirement\_google) | >= 5.7.0, < 7.0.0 |
 
 ## Providers
 
