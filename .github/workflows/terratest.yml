@@ -11,6 +11,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Run Terratest
-        uses: cloudposse/github-action-terratest@main
+        uses: cloudposse/github-action-terratest@5bc8230c49424e6d0d3ec3bebe4bbf2977d53f87 # v1.0.0
         with:
           sourceDir: tests
